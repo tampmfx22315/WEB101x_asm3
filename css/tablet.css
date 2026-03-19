@@ -1,0 +1,50 @@
+@media (max-width: 1024px) {
+  /* Navbar */
+
+  .navbar-links .avatar {
+    width: auto;
+    aspect-ratio: 1/1;
+  }
+
+  .navbar-links .avatar img {
+    display: none;
+  }
+
+  /* Job Info */
+
+  .job-info-list {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+  }
+
+  /* Certificate */
+
+  .certificate-content {
+    flex-direction: column;
+  }
+
+  .certificate-img {
+    margin-bottom: 15px;
+  }
+
+  .certificate-img img {
+    width: 100%;
+    height: auto;
+  }
+
+  .certificate-detail {
+    margin-left: 0;
+  }
+
+  /* Project */
+
+  .project-feature {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    grid-template-rows: repeat(2, auto);
+  }
+
+  .project-feature .feature:last-child {
+    grid-column: 2/3;
+  }
+}

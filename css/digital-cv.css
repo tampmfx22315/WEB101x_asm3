@@ -1,0 +1,155 @@
+/* Charter */
+
+#charter {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  padding: 30px;
+  gap: 30px;
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* Section */
+
+.section {
+  padding: 0 20px;
+}
+
+.section-title {
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.4);
+}
+
+.section-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.section-item {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  padding: 10px 0;
+}
+
+.section-item .icon {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0 20px;
+}
+
+.section-item svg {
+  width: 30px;
+  height: 30px;
+}
+
+.section-item .detail {
+  padding: 0 20px;
+}
+
+/* Goals */
+
+#goals {
+  grid-area: 1/1/2/2;
+}
+
+#goals .section-item {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Scope */
+
+#scope {
+  grid-area: 2/1/3/2;
+}
+
+.scope-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.scope-item {
+  padding: 0 20px;
+}
+
+.scope-item h3 {
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+/* Team */
+
+#team {
+  grid-area: 1/2/2/3;
+}
+
+/* Primary */
+
+#primary {
+  grid-area: 2/2/3/3;
+}
+
+/* Timeline */
+
+#timeline {
+  grid-area: 1/3/3/3;
+}
+
+#timeline .section-item {
+  margin-bottom: 15px;
+}
+
+#timeline .section-item .icon .number {
+  width: 50px;
+  height: 50px;
+  background-color: #9e88ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: #000 solid 2px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 1.5rem;
+}
+
+#timeline .detail {
+  border-bottom: rgba(0, 0, 0, 0.2) 1px dashed;
+  padding-bottom: 10px;
+}
+
+/* Tablet and Mobile */
+
+@media (max-width: 1024px) {
+  /* Charter */
+
+  #charter {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .section {
+    grid-area: auto !important;
+  }
+
+  .section-item {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .section-item .icon {
+    padding-bottom: 10px;
+  }
+
+  /* Scopes */
+
+  .scope-list {
+    grid-template-columns: 1fr;
+  }
+
+  /* Timeline */
+
+  #timeline .section-item .icon {
+    justify-content: flex-start;
+  }
+}
